@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# Downloads and built files, too large for the repository
+texts/_raw/
+texts/cells/*
+!texts/cells/CELLS.md
+!texts/cells/qere-wlc.jsonl
+!texts/cells/witness-wlc.json

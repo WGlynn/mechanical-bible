@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2e9d6">
+<meta name="description" content="The Bible in its published editions, English beside Greek and Hebrew, with studies whose every quotation is checked against the text.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2e9d6'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='22' text-anchor='middle' fill='%23a2301d'%3EM%3C/text%3E%3C/svg%3E">
+<title>The Mechanical Bible</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=GFS+Didot&family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=Noto+Serif+Hebrew:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<header class="masthead">
+  <a class="mark" href="#/" aria-label="The Mechanical Bible"><svg class="cross-t" viewBox="0 0 20 30" aria-hidden="true" focusable="false"><path d="M8.3 0h3.4v30H8.3z M0.6 8h18.8v3.2H0.6z"/></svg><span aria-hidden="true">he Mechanical Bible</span></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#/read" data-nav="read">Read</a>
+    <a href="#/themes" data-nav="themes">Studies</a>
+    <a href="#/sources" data-nav="sources">Sources</a>
+  </nav>
+  <form id="goto" class="goto" autocomplete="off">
+    <label for="goto-input" class="sr">Go to a passage</label>
+    <input id="goto-input" name="ref" placeholder="John 3:16" spellcheck="false">
+  </form>
+</header>
+<main id="view" tabindex="-1"></main>
+<aside id="margin" class="margin" aria-label="Verse notes" hidden></aside>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
